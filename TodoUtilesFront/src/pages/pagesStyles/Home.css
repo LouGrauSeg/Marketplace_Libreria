@@ -1,0 +1,36 @@
+.carousel-wrap {
+    width: 74.8em; 
+    background-color: transparent;
+    box-sizing: border-box;
+}
+
+.product-carousel {
+    display: flex;
+    overflow-x: auto;
+    overflow-y: hidden; 
+    scroll-behavior: smooth;
+    gap: 16px;
+    padding-bottom: 8px;
+}
+
+.product-carousel {
+    overscroll-behavior: contain;
+}
+
+.product-carousel::-webkit-scrollbar {
+    height: 8px;
+}
+
+.product-carousel::-webkit-scrollbar-thumb {
+    background-color: rgba(0, 0, 0, 0.2);
+    border-radius: 10px;
+}
+
+.product-carousel::-webkit-scrollbar-thumb:hover {
+    background-color: rgba(0, 0, 0, 0.4);
+}
+
+/* Opcional: hace que las tarjetas no se achiquen */
+.product-carousel > * {
+    flex: 0 0 auto;
+}
